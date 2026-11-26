@@ -1,0 +1,26 @@
+name: spring_counter
+description: >-
+  An odometer-style animated number counter for Flutter. Digits roll smoothly
+  with springs, with grouping, decimals, zero padding, prefix and suffix.
+version: 0.1.0
+repository: https://github.com/6Rix6/spring_counter
+topics:
+  - animation
+  - widget
+  - counter
+  - number
+  - spring
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  motor: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
